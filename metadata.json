@@ -1,0 +1,6 @@
+{
+  "name": "Smart ICT Signal Pro",
+  "description": "Premium AI-powered Forex and Crypto Trading Dashboard using ICT & SMC Smart Money Concepts analysis of chart images.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
